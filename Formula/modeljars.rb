@@ -1,28 +1,28 @@
 class Modeljars < Formula
   desc "Discover and securely prefetch qualified local AI models"
   homepage "https://modeljars.org"
-  version "0.1.84"
+  version "0.1.85"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ModelJars/modeljars/releases/download/v0.1.84/modeljars-macos-aarch64"
-      sha256 "f5bbb0e89774d7e9434c40cd0f5f337cd5688b3b641663b53f74a87690c3070f"
+      url "https://github.com/ModelJars/modeljars/releases/download/v0.1.85/modeljars-macos-aarch64"
+      sha256 "44060b5a5916442632db47f8b0540e23b48cf8c631b1b4293f876f38fb1f2c42"
     end
     on_intel do
-      url "https://github.com/ModelJars/modeljars/releases/download/v0.1.84/modeljars-macos-x86_64"
-      sha256 "b556850faf98b898cf120f1987daf79b5a81aadaab07e4c3e04350989e4c8c8b"
+      url "https://github.com/ModelJars/modeljars/releases/download/v0.1.85/modeljars-macos-x86_64"
+      sha256 "3ccde0dbd6ff67431b0195cc4758c3a5944645d45a0a9b7df01a73d252ce03a7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ModelJars/modeljars/releases/download/v0.1.84/modeljars-linux-aarch64"
-      sha256 "0e64c0cf225e8349f70a0d2c18427fb536251edecc9d8faac89508daf77336ca"
+      url "https://github.com/ModelJars/modeljars/releases/download/v0.1.85/modeljars-linux-aarch64"
+      sha256 "2cb3969edcd50e938eb5de0b76337af504b1cc3822b2af6338136d19a67428a3"
     end
     on_intel do
-      url "https://github.com/ModelJars/modeljars/releases/download/v0.1.84/modeljars-linux-x86_64"
-      sha256 "7d40783d16bc070c85a1db419f920a42ce5488db01212dad74a57f4f77c80849"
+      url "https://github.com/ModelJars/modeljars/releases/download/v0.1.85/modeljars-linux-x86_64"
+      sha256 "18ccc6cfb74aa383f277eb4ee0e131c6792e0a78f7c9df6444ce4bdc9e678070"
     end
   end
 
