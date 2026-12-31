@@ -7,18 +7,18 @@ class Mfcqi < Formula
   on_macos do
     on_arm do
       url "https://github.com/integrallis/mfcqi-java/releases/download/v0.9.0/mfcqi-macos-aarch64"
-      sha256 "6d75bd48a8ef532de8e7f7c829e4e97a2b416c7ad05b1dd4f7dc6be697591f58"
+      sha256 "e65e4a1f8c9929f93a21bd8f1b41a2dbf119012fbfd6669ef08102a91729d5a8"
     end
     on_intel do
       url "https://github.com/integrallis/mfcqi-java/releases/download/v0.9.0/mfcqi-macos-x86_64"
-      sha256 "4cad50e79d30b854bd31551dfcd6928003e16daa8a22e4751e9cd8597d05bb76"
+      sha256 "38e697aa058407713a0be735939c005213de6b7a19cc31489a2b492f6e744989"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/integrallis/mfcqi-java/releases/download/v0.9.0/mfcqi-linux-x86_64"
-      sha256 "608568cac712bc7c93b69809160ee512bce3af639bac889886d80c6f6fc32aea"
+      sha256 "a4c6a86a9e9ad07e3c27fc9cc5328961094c6674478e106ffb1d5e23309b4986"
     end
   end
 
