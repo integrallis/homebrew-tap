@@ -1,24 +1,24 @@
 class Mfcqi < Formula
   desc "Multi-Factor Code Quality Index for Java codebases"
   homepage "https://github.com/integrallis/mfcqi-java"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.8.0/mfcqi-macos-aarch64"
-      sha256 "e33b4efc1872837552570fe9c398c57ddcd4293d3498950b3c92e22ca899f7d2"
+      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.9.0/mfcqi-macos-aarch64"
+      sha256 "6d75bd48a8ef532de8e7f7c829e4e97a2b416c7ad05b1dd4f7dc6be697591f58"
     end
     on_intel do
-      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.8.0/mfcqi-macos-x86_64"
-      sha256 "9d89f5ea513d0e95a8ba89e1a11c8dab9af7db8828009f0cabb5a7f950c0722d"
+      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.9.0/mfcqi-macos-x86_64"
+      sha256 "4cad50e79d30b854bd31551dfcd6928003e16daa8a22e4751e9cd8597d05bb76"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.8.0/mfcqi-linux-x86_64"
-      sha256 "a6e1d24c55542e9d087f73eb49902ee1b6c8578db99965e60c226e20e38bf390"
+      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.9.0/mfcqi-linux-x86_64"
+      sha256 "608568cac712bc7c93b69809160ee512bce3af639bac889886d80c6f6fc32aea"
     end
   end
 
