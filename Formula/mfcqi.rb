@@ -1,24 +1,21 @@
 class Mfcqi < Formula
   desc "Multi-Factor Code Quality Index for Java codebases"
   homepage "https://github.com/integrallis/mfcqi-java"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.7.0/mfcqi-macos-aarch64"
-      sha256 "c7f7871a785a725d19322907be2a5306197ec4c10a9c0695790a33c772b40fc4"
+      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.8.0/mfcqi-macos-aarch64"
+      sha256 "05a1c10a480106b8549b926bfa0f197ee542a5a960b01c582195fde84c7f811d"
     end
-    on_intel do
-      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.7.0/mfcqi-macos-x86_64"
-      sha256 "5daa860bc015612b5f3c4c8a778a4fb5a8c3156d3308f35c2472dcdc73f14f6d"
-    end
+    # Intel macOS: no native binary is published; use the JVM distribution or build from source.
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.7.0/mfcqi-linux-x86_64"
-      sha256 "277a2729de33e3acb1c4e63ded667c8d0ecb5496f91ddf13bff6bf7d745ff5fe"
+      url "https://github.com/integrallis/mfcqi-java/releases/download/v0.8.0/mfcqi-linux-x86_64"
+      sha256 "1537020be686cae52b66d6d1a9b9bded79752daa280ecd0c39d58d840ccba99d"
     end
   end
 
