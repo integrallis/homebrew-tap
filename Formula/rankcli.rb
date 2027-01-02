@@ -1,28 +1,28 @@
 class Rankcli < Formula
   desc "Ship code, get ranked - SEO/GEO audits for CI/CD"
   homepage "https://rankcli.dev"
-  version "0.0.78"
+  version "0.0.79"
   license "FSL-1.1-MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/integrallis/rankcli/releases/download/v0.0.78/rankcli-macos-aarch64"
-      sha256 "f352ded4fd5fd7d219ca9deff4c3dd62d68b94916c999f2fd59b048302115056"
+      url "https://github.com/integrallis/rankcli/releases/download/v0.0.79/rankcli-macos-aarch64"
+      sha256 "f9727f2c2dd1f8cb3f7537d11d7859265061d6be93691f167cdcad9655410ffa"
     end
     on_intel do
-      url "https://github.com/integrallis/rankcli/releases/download/v0.0.78/rankcli-macos-x86_64"
-      sha256 "7522ad3be4eb3ca21fa1424f570975a8ac6893e1cdce0b3cc1e1c9abf916893a"
+      url "https://github.com/integrallis/rankcli/releases/download/v0.0.79/rankcli-macos-x86_64"
+      sha256 "05b92be83cb5c36865d02955a713c4406d23ac8e4ef0b34fdf0395ba7a5af98c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/integrallis/rankcli/releases/download/v0.0.78/rankcli-linux-aarch64"
-      sha256 "b47bc35131bb5f177aafc9e40780a17d3f735bd5ab49069af5b2bf4fc3fd67d6"
+      url "https://github.com/integrallis/rankcli/releases/download/v0.0.79/rankcli-linux-aarch64"
+      sha256 "1bab12f8368502a4860aeed324c96b6d662695221a6980042915010acc77d704"
     end
     on_intel do
-      url "https://github.com/integrallis/rankcli/releases/download/v0.0.78/rankcli-linux-x86_64"
-      sha256 "96932ee1ea2aedf80c84ccffb7a53342ec1c2f42b1d63770e14f047e20efd770"
+      url "https://github.com/integrallis/rankcli/releases/download/v0.0.79/rankcli-linux-x86_64"
+      sha256 "418fca06970eef4cdb00ed3ccbe86e127c5fcd64ddf237f6c255d440d69dadc7"
     end
   end
 
